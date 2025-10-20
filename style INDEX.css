@@ -1,0 +1,423 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background: rgb(5, 5, 59);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    flex-wrap: wrap; 
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 0px;
+}
+
+.identitas {
+    flex-grow: 1; 
+}
+
+.smanti {
+    font-size: 20px;
+    padding: 20px;
+    margin: 0; 
+}
+
+.banner {
+    background-image: url('bangunan smanti.jpg'); 
+    height: 400px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 0px;
+    display: grid;
+    place-items: center;
+    color: rgb(17, 17, 63);
+    text-shadow: 0 0 5px white;
+}
+
+h1{
+    animation: gerak 3s ease;
+}
+
+@keyframes gerak{
+            0%{
+                transform: translateY(20px);
+                opacity: 0;
+            }
+
+            100%{
+                opacity: 1;
+            }
+        }
+
+h1:hover{
+    color: rgb(206, 172, 78);
+}
+
+
+nav {
+    background-color: rgb(12, 12, 75);
+    margin-left: auto; 
+    width: 100%; 
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; 
+}
+
+nav ul li {
+    position: relative;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    display: block;
+}
+
+nav ul li a:hover {
+    background: rgb(4, 4, 51);
+    border-radius: 5px;
+}
+
+nav ul li ul {
+    display: none;
+    position: absolute;
+    top: 35px;
+    left: 0;
+    background: rgb(12, 12, 68);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+}
+
+nav ul li ul li {
+    margin: 0;
+    width: 150px;
+}
+
+nav ul li ul li a { 
+    padding: 10px;
+    font-weight: normal;
+}
+
+nav ul li:hover ul {
+    display: block;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 300px; 
+    grid-template-rows: auto 1fr auto;
+    gap: 20px;
+    margin: 20px;
+    min-height: 60vh; 
+}
+
+.kembali{
+    background-color: blue;
+    display: inline-block;
+    width: fit-content;
+    color: white;
+    margin: auto;
+}
+.kembaliguru{
+    color: white;
+}
+
+main {
+    grid-column: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+aside {
+    grid-column: 2;
+    background-color: rgb(252, 115, 66);
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    padding: 20px;
+    color: white;
+    height: 100px;
+    line-height: 16px;
+    grid-row: 1 / -1; 
+}
+
+footer {
+    background-color: rgb(12, 12, 75);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    grid-column: 1 / -1; 
+}
+
+section.setting1 {
+    background-color: white;
+    border: none;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+}
+
+section.setting1 article {
+    background-color: rgb(131, 120, 141);
+    color: white;
+    font-size: 12pt;
+    border-radius: 10px;
+    box-shadow: 10px 10px rgb(103, 87, 119);
+    padding: 20px;
+    margin-bottom: 15px;
+    height: auto; 
+}
+
+h2 {
+    text-align: center;
+    color: rgb(5, 5, 59); 
+}
+
+.sambutan {
+    background-color: white;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.sambutan blockquote {
+    border-left: 4px solid rgb(12, 12, 75);
+    padding-left: 20px;
+    font-style: italic;
+    color: rgb(5, 5, 59);
+}
+
+.sambutan cite {
+    display: block;
+    text-align: right;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.sambutan small {
+    color: #666;
+    font-size: 0.9em;
+}
+
+/* Style untuk Halaman Berita */
+.kegiatan {
+    padding: 20px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.grid-kegiatan {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card-kegiatan {
+    background-color: rgb(131, 120, 141);
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s; /* Interaktif: Hover effect */
+}
+
+.card-kegiatan:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+.card-kegiatan h3 {
+    color: white;
+    margin-top: 0;
+}
+
+.galeri-foto {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+    flex-wrap: wrap;
+}
+
+.galeri-foto img {
+    width: 100px;
+    height: 80px;
+    border-radius: 5px;
+    object-fit: cover; 
+}
+
+.waktu-posting {
+    display: block;
+    font-size: 0.9em;
+    color: #ddd;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* Style untuk Halaman Guru */
+h4 {
+    text-align: center;
+    color: rgb(5, 5, 59);
+}
+
+span {
+    font-weight: bold;
+}
+
+section { /* Untuk halaman guru */
+    border: 1px solid black;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    padding: 20px;
+    margin: 10px;
+}
+
+.guru{
+    background-image: url(backround\ foto.jpg);
+}
+
+img { 
+    width: 150px;
+    border-radius: 50%;
+    height: 160px;
+    object-fit: cover; 
+}
+
+p {
+    margin-top: 10px;
+}
+.biodataguru{
+    background-image: url('backround foto.jpg');
+}
+
+/* Tombol / link kembali */
+.kembaliguru {
+    text-decoration: none;
+}
+
+/* Style untuk Halaman Kontak (Baru) */
+.form-kontak {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.form-kontak h2 {
+    text-align: center;
+    color: rgb(5, 5, 59);
+}
+
+.form-kontak p { /* Info alamat */
+    text-align: center;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.form-kontak form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-kontak label {
+    font-weight: bold;
+    color: rgb(5, 5, 59);
+}
+
+.form-kontak input,
+.form-kontak textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s; /* Interaktif */
+}
+
+.form-kontak input:focus,
+.form-kontak textarea:focus {
+    border-color: rgb(12, 12, 75);
+    outline: none;
+}
+
+.form-kontak button {
+    background-color: rgb(12, 12, 75);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.form-kontak button:hover {
+    background-color: rgb(4, 4, 51);
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .container {
+        grid-template-columns: 1fr;
+        margin: 10px;
+    }
+    
+    aside {
+        grid-column: 1;
+        height: auto;
+    }
+    
+    .grid-kegiatan {
+        grid-template-columns: 1fr;
+    }
+    
+    .galeri-foto {
+        justify-content: center;
+    }
+}
+
